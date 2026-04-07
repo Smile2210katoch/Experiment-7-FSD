@@ -1,0 +1,10 @@
+target/
+*.log
+*.tmp
+*.class
+*.iml
+.idea/
+.vscode/
+.DS_Store
+.mvn/
+node_modules/
